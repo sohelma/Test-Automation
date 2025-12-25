@@ -41,7 +41,7 @@ git init
 git add .
 git commit -m "API tests and documentation"
 git branch -M main
-git remote add origin [url]
+git remote add origin [https://github.com/sohelma/Test-Automation]
 git push -u origin main
 
 
