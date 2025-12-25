@@ -2,7 +2,7 @@ const { test, expect } = require('@playwright/test');
 
 test.describe('Practical Test Automation Assignment - API', () => {
 
-  // ১. JSONPlaceholder GET Request (পজিটিভ কেস)
+  // 1. JSONPlaceholder GET Request 
   test('Verify JSONPlaceholder GET Request', async ({ request }) => {
     const response = await request.get('https://jsonplaceholder.typicode.com/posts/1');
     expect(response.status()).toBe(200);
@@ -11,14 +11,14 @@ test.describe('Practical Test Automation Assignment - API', () => {
     expect(body.id).toBe(1);
   });
 
-  // ২. Reqres POST Request - (এখানে 403 এরর হ্যান্ডলিং যোগ করা হয়েছে)
+  // 2. Reqres POST Request 
   test('Verify Reqres POST Request - Create User', async ({ request }) => {
     const response = await request.post('https://reqres.in/api/users', {
       headers: { 'User-Agent': 'Mozilla/5.0' },
       data: { "name": "Arif", "job": "QA Automation" }
     });
 
-    // যদি সার্ভার 403 দেয়, তবে টেস্ট ফেল না করিয়ে স্কিপ করবে
+    // if server showing 403, will be skip without test-fail 
     if (response.status() === 403) {
       console.log('⚠️ Reqres.in blocked the request (403). Server-side issue.');
       test.skip(true, 'Skipping due to server-side 403 Forbidden');
@@ -30,9 +30,9 @@ test.describe('Practical Test Automation Assignment - API', () => {
     }
   });
 
-  // ৩. Edge Case - (নেগেটিভ কেস)
+  // 3. Edge Case 
   test('Verify 404 for Invalid User', async ({ request }) => {
-    // এখানে আমরা JSONPlaceholder ব্যবহার করছি কারণ Reqres ব্লক করছে
+    // using JSONPlaceholder case Reqres is blocking
     const response = await request.get('https://jsonplaceholder.typicode.com/posts/9999', {
       headers: { 'User-Agent': 'Mozilla/5.0' }
     });

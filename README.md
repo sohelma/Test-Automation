@@ -2,19 +2,19 @@
 
 This project demonstrates automated API testing using **Playwright**. It covers positive, negative, and edge cases for the provided public APIs.
 
-##  Setup Instructions
+# Setup Instructions
 1. **Prerequisites**: Ensure have [Node.js](https://nodejs.org/) installed (v18 or higher).
 2. **Test**: Extract the project files into a folder.
 3. **Install Dependencies**: Open terminal in the project folder and run:
 Terminal
    npm install
 
-##  Steps to Execute Tests
+# Steps to Execute Tests
 npx playwright test
 npx playwright show-report
 
 
-## Testing Approach
+# Testing Approach
 
 Tool Selection: Used Playwright for API testing and execution.
 
@@ -31,11 +31,10 @@ Edge Case Testing: Specifically tested for non-existing resources to ensure the 
 Structure: Followed a clean directory structure with descriptive test names for better readability.
 
 
-### At the end: GitHub (Steps to Push)
-1.  GitHub(https://github.com/) New Repository
-2.  `playwright-api-assignment` and **Create** 
+# At the end: GitHub (Steps to Push)
+1.  GitHub(https://github.com/) New Repository create
 
-Terminal
+Terminal open then apply following
 
 git init
 git add .
