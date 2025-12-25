@@ -4,8 +4,8 @@ This project demonstrates automated API testing using **Playwright**. It covers 
 
 ##  Setup Instructions
 1. **Prerequisites**: Ensure have [Node.js](https://nodejs.org/) installed (v18 or higher).
-2. **Clone/Download**: Extract the project files into a folder.
-3. **Install Dependencies**: Open your terminal in the project folder and run:
+2. **Test**: Extract the project files into a folder.
+3. **Install Dependencies**: Open terminal in the project folder and run:
 Terminal
    npm install
 
@@ -43,3 +43,6 @@ git commit -m "API tests and documentation"
 git branch -M main
 git remote add origin [url]
 git push -u origin main
+
+
+https://github.com/sohelma/Test-Automation
